@@ -1,0 +1,5 @@
+customtkinter
+pytsk3
+pillow
+psutil
+filetype
